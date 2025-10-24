@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:gravity="center_horizontal">
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Quiz"
+        android:textSize="30sp"
+        android:layout_marginTop="30dp"
+        android:layout_marginBottom="30dp"
+        android:padding="12dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Q1: What is the capital of Pakistan?"
+        android:textSize="20dp"
+        android:textStyle="bold"
+        android:layout_marginBottom="12dp"
+        android:id="@+id/q1">
+    </TextView>
+    <RadioGroup
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/group_1">
+    <RadioButton
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Lahore"
+        android:textSize="20dp"
+        android:layout_marginBottom="12dp"
+        android:id="@+id/q1o1">
+    </RadioButton>
+
+    <RadioButton
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Bahawalpur"
+        android:textSize="20dp"
+        android:layout_marginBottom="12dp"
+        android:id="@+id/q1o2">
+    </RadioButton>
+    <RadioButton
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Islamabad"
+        android:textSize="20dp"
+        android:layout_marginBottom="12dp"
+        android:id="@+id/q1o3">
+    </RadioButton>
+    <RadioButton
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Multan"
+        android:textSize="20dp"
+        android:layout_marginBottom="12dp"
+        android:id="@+id/q1o4">
+    </RadioButton>
+    </RadioGroup>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Q2: Who is the Prime Minister of Pakistan?"
+        android:textSize="20dp"
+        android:textStyle="bold"
+        android:layout_marginBottom="12dp"
+        android:id="@+id/q2">
+    </TextView>
+    <RadioGroup
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/group_2">
+    <RadioButton
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Imran Khan"
+        android:textSize="20dp"
+        android:layout_marginBottom="12dp"
+        android:id="@+id/q2o1">
+    </RadioButton>
+
+    <RadioButton
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Nawaz Sharif"
+        android:textSize="20dp"
+        android:layout_marginBottom="12dp"
+        android:id="@+id/q2o2">
+    </RadioButton>
+    <RadioButton
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Shabaz Sharif"
+        android:textSize="20dp"
+        android:layout_marginBottom="12dp"
+        android:id="@+id/q2o3">
+    </RadioButton>
+    <RadioButton
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Asif Ali"
+        android:textSize="20dp"
+        android:layout_marginBottom="12dp"
+        android:id="@+id/q2o4">
+    </RadioButton>
+    </RadioGroup>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Q3: Is Sun a Planet?"
+        android:textSize="20dp"
+        android:textStyle="bold"
+        android:layout_marginBottom="12dp"
+        android:id="@+id/q3">
+    </TextView>
+    <RadioGroup
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/group_3">
+    <RadioButton
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="yes"
+        android:textSize="20dp"
+        android:layout_marginBottom="12dp"
+        android:id="@+id/q3o1">
+    </RadioButton>
+
+    <RadioButton
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="No"
+        android:textSize="20dp"
+        android:layout_marginBottom="12dp"
+        android:id="@+id/q3o2">
+    </RadioButton>
+    </RadioGroup>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Q4: What is 2 + 2=?"
+        android:textSize="20dp"
+        android:textStyle="bold"
+        android:layout_marginBottom="12dp"
+        android:id="@+id/q4">
+    </TextView>
+    <RadioGroup
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/group_4">
+    <RadioButton
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="3"
+        android:textSize="20dp"
+        android:layout_marginBottom="12dp"
+        android:id="@+id/q4o1">
+    </RadioButton>
+
+    <RadioButton
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="5"
+        android:textSize="20dp"
+        android:layout_marginBottom="12dp"
+        android:id="@+id/q4o2">
+    </RadioButton>
+    <RadioButton
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="6"
+        android:textSize="20dp"
+        android:layout_marginBottom="12dp"
+        android:id="@+id/q4o3">
+    </RadioButton>
+    <RadioButton
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="4"
+        android:textSize="20dp"
+        android:layout_marginBottom="12dp"
+        android:id="@+id/q4o4">
+    </RadioButton>
+    </RadioGroup>
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Q5: Who was the founder of Pakistan?"
+        android:textSize="20dp"
+        android:textStyle="bold"
+        android:layout_marginBottom="12dp"
+        android:id="@+id/q5">
+    </TextView>
+    <RadioGroup
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/group_5">
+    <RadioButton
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Quaid-e-Azam"
+        android:textSize="20dp"
+        android:layout_marginBottom="12dp"
+        android:id="@+id/q5o1">
+    </RadioButton>
+
+    <RadioButton
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Allama Iqbal"
+        android:textSize="20dp"
+        android:layout_marginBottom="12dp"
+        android:id="@+id/q5o2">
+    </RadioButton>
+    <RadioButton
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Sir Sayed Ahmad Khan"
+        android:textSize="20dp"
+        android:layout_marginBottom="12dp"
+        android:id="@+id/q5o3">
+    </RadioButton>
+    <RadioButton
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="None"
+        android:textSize="20dp"
+        android:layout_marginBottom="12dp"
+        android:id="@+id/q5o4">
+    </RadioButton>
+    </RadioGroup>
+
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Submit"
+        android:layout_marginBottom="12dp"
+        android:id="@+id/button_submit">
+
+    </Button>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Score:"
+        android:textSize="20sp"
+        android:padding="12dp"
+        android:id="@+id/score_tv">
+
+    </TextView>
+
+</LinearLayout>
+    </ScrollView>
+
+
+
+</RelativeLayout>
